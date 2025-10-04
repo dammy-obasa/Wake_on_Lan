@@ -25,7 +25,9 @@ This PowerShell script automates the configuration of **Wake-on-LAN (WoL)** sett
 
 ## 🚀 Usage
 
-1. Open PowerShell as Administrator  
-2. Run the script:
+1. Open PowerShell as Administrator
+2. Download the Enable-WakeOnLAN.ps1
+3. cd to the path where Enable-WakeOnLAN.ps1 is downloaded
+4. Run the script:
    ```powershell
    .\Enable-WakeOnLAN.ps1
